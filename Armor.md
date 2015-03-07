@@ -1,5 +1,5 @@
 # ARMOR
-Temperature API mod in vanilla calculates the ability of the armor to reduce the temperature based on a percentage instead of a fixed value. Though this may change later in the future. 
+Temperature API mod in vanilla calculates the ability of the armor to reduce the temperature based on a percentage instead of a fixed value. Though this may change later in the future.  
 Tier 1: 10%  
 Tier 2: 15%  
 Tier 3: 20%  
